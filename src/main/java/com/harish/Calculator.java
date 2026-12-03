@@ -15,11 +15,9 @@ public class Calculator {
     }
 
     public int divide(int a, int b) {
-        int unused = 0;
-        try {
-            return a / b;
-        } catch (Exception e) {
+        if (b == 0) {
+            throw new IllegalArgumentException("Divisor cannot be zero");
         }
-        return 0;
+        return a / b;
     }
 }
